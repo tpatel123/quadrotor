@@ -27,3 +27,5 @@ Features
 - FreeRTOS task synchronization
 - Fault detection and watchdog monitoring
 - Real-time telemetry
+
+Bitcraze 7x20 mm brushed DC motor
