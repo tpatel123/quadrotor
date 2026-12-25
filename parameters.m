@@ -67,7 +67,14 @@ Ixx = 1.8e-5;
 Iyy = 1.8e-5;
 Izz = 3.6e-5;
 
+Kp_roll = 0.03;
+Kd_roll = 0.012;
 
+Kp_pitch = 0.03;
+Kd_pitch = 0.012;
+
+Kp_yaw = 0.15;
+Kd_yaw = 0.09;
 
 
 %[appendix]{"version":"1.0"}
